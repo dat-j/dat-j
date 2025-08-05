@@ -4,7 +4,7 @@
   <img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="200"/>
 </p>
 
-<h3 align="center">🚀 Fullstack Web Developer | Problem Solver | Lifelong Learner 🚀</h3>
+<h3 align="center">🚀 Fullstack Web Developer 🚀</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/thisisdat1003" target="_blank">
@@ -43,21 +43,6 @@
   <img src="https://img.shields.io/badge/Docker-000?style=for-the-badge&logo=docker"/>
   <img src="https://img.shields.io/badge/Git-000?style=for-the-badge&logo=git"/>
 </p>
-
----
-
-### 📈 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=radical" alt="GitHub Stats"/>
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=radical" alt="Top Languages"/>
-</p>
-
----
-
-### 🌟 Quote I Live By
-> “Code is like humor. When you have to explain it, it’s bad.” — Cory House
 
 ---
 
