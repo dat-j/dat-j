@@ -43,5 +43,3 @@
   <img src="https://img.shields.io/badge/Docker-000?style=for-the-badge&logo=docker"/>
   <img src="https://img.shields.io/badge/Git-000?style=for-the-badge&logo=git"/>
 </p>
-
----
